@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="infrangible_salesrulediscountrounding" translate="label" type="text" sortOrder="1280" showInDefault="1" showInWebsite="1" showInStore="0">
+            <label>Discount Rounding</label>
+            <tab>infrangible</tab>
+            <resource>Infrangible_SalesRuleDiscountRounding::config_infrangible_salesrulediscountrounding</resource>
+            <group id="general" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="0">
+                <label>General</label>
+                <field id="enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="0">
+                    <label>Enabled</label>
+                    <comment>Rounds the discounts so that every single piece has the same discount in whole cents.</comment>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="mode" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="0">
+                    <label>Rounding</label>
+                    <comment>In favor of the customer, the discount is never lower than the rule promises.</comment>
+                    <source_model>Infrangible\SalesRuleDiscountRounding\Model\Config\Source\Mode</source_model>
+                    <depends>
+                        <field id="enabled">1</field>
+                    </depends>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
