@@ -22,8 +22,8 @@ Three pieces at 9.99 with a discount of 10.00 for the row:
   order, invoices and refunds use the rounded discount.
 - **In favor of the customer** (default): the discount is never lower than the rule promises. It can be higher by less
   than one cent for each piece.
-- **To the nearest cent:** the difference is smaller on average, but the discount can be lower than promised, for example
-  9.99 instead of a voucher of 10.00.
+- **To the nearest cent:** the difference is smaller on average, but the discount can be lower than promised, for
+  example 9.99 instead of a voucher of 10.00.
 - A discount that can be divided does not change. A discount never exceeds the price of the item.
 - With several currencies, the amounts in the base currency are rounded in the same way.
 - Quantities with decimals, for example 1.5 kg, are not rounded. The discount of the shipping costs does not change.
